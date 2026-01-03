@@ -1,0 +1,19 @@
+body{
+    text-align: center;
+}
+.header h1{
+    color: #1e90ff;
+}
+.main {
+    background-color: #eaf7ff;
+}
+.main h2{
+    color: #1e90ff;
+}
+.footer h1{
+    color: #1e90ff;
+}
+.main img:hover{
+    background-color: #e6f7ff;
+}
+

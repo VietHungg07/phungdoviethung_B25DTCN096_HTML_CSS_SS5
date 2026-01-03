@@ -1,0 +1,17 @@
+.All{
+    text-align: center;
+    font-family: Arial;
+}
+.All h2{
+    color: #1e90ff;
+}
+.All input{
+    border: 1px solid #1e90ff;
+}
+.All textarea{
+    border: 1px solid #1e90ff;
+}
+.All button{
+    background-color: #00bfff;
+    color: white;
+}

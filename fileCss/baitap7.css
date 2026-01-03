@@ -1,0 +1,27 @@
+.general {
+    text-align: center;
+}
+header{
+    background-color:#eaf7ff ;
+}
+.header h1{
+    color: blue;
+}
+.header p{
+    color: blue;
+}
+.main h2{
+    color: rgb(30, 166, 224);
+}
+.bas1 {
+   color: red; 
+}
+.bas2{
+    font-style: italic;
+}
+.bas3 {
+    text-decoration: underline;
+}
+.bas4{
+    font-weight: bolder;
+}
